@@ -8,7 +8,7 @@
 <text x="24" y="126" fill="#4ade80" xml:space="preserve" textLength="27" lengthAdjust="spacingAndGlyphs">web</text>
 <text x="132" y="126" fill="#e6edf3" xml:space="preserve" textLength="378" lengthAdjust="spacingAndGlyphs">NestJS<tspan fill="#8b949e"> · </tspan>Next.js<tspan fill="#8b949e"> · </tspan>.NET<tspan fill="#8b949e"> · </tspan>Django<tspan fill="#8b949e"> · </tspan>Magento</text>
 <text x="24" y="152" fill="#fbbf24" xml:space="preserve" textLength="36" lengthAdjust="spacingAndGlyphs">data</text>
-<text x="132" y="152" fill="#e6edf3" xml:space="preserve" textLength="252" lengthAdjust="spacingAndGlyphs">PostgreSQL<tspan fill="#8b949e"> · </tspan>MySQL<tspan fill="#8b949e"> · </tspan>MongoDB</text>
+<text x="132" y="152" fill="#e6edf3" xml:space="preserve" textLength="324" lengthAdjust="spacingAndGlyphs">PostgreSQL<tspan fill="#8b949e"> · </tspan>MySQL<tspan fill="#8b949e"> · </tspan>MongoDB<tspan fill="#8b949e"> · </tspan>Redis</text>
 <text x="24" y="178" fill="#f472b6" xml:space="preserve" textLength="45" lengthAdjust="spacingAndGlyphs">cloud</text>
 <text x="132" y="178" fill="#e6edf3" xml:space="preserve" textLength="432" lengthAdjust="spacingAndGlyphs">AWS<tspan fill="#8b949e"> · </tspan>Google Cloud<tspan fill="#8b949e"> · </tspan>Docker<tspan fill="#8b949e"> · </tspan>Kubernetes<tspan fill="#8b949e"> · </tspan>CI/CD</text>
 <text x="24" y="214" fill="#e6edf3" xml:space="preserve" textLength="135" lengthAdjust="spacingAndGlyphs"><tspan fill="#4ade80">hilario@dev</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#70b5f9">~</tspan><tspan fill="#8b949e">$ </tspan></text>
