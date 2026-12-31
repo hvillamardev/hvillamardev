@@ -25,5 +25,5 @@
 ### 🛠️ Tech stack
 
 <p align="center">
-<img src="./assets/stack.svg" alt="languages: TypeScript, Python, C#, PHP; web: NestJS, Next.js, Django; data: PostgreSQL, MySQL, MongoDB; cloud: AWS, Google Cloud, Docker, Kubernetes, CI/CD" width="700">
+<img src="./assets/stack.svg" alt="languages: TypeScript, Python, C#, PHP; web: NestJS, Next.js, .NET, Django, Magento; data: PostgreSQL, MySQL, MongoDB; cloud: AWS, Google Cloud, Docker, Kubernetes, CI/CD" width="700">
 </p>
