@@ -14,9 +14,9 @@
 
 </div>
 
-🚀 For more than 10 years I've been building software that people rely on every day: web platforms, access control and facial recognition systems, e-commerce, payment systems and AI applications.
+👋 I have more than 10 years of experience building software for web platforms, access control, facial recognition, e-commerce, payments and AI.
 
-🏗️ I design scalable, high-availability systems with microservices, event-driven and cloud-native architectures, and I lead and mentor the teams that bring them to life.
+I design scalable, highly available distributed systems and the cloud infrastructure they run on. I also lead engineering teams, defining technical standards, reviewing code and mentoring developers.
 
 🎓 Master's degree in Software Engineering and Computer Systems.
 
